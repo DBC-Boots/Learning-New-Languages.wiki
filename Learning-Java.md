@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [Learning Another Language](Learning-Another-Language) ▸ **Java**
+> [Wiki](Home) ▸ **Java**
 
 # Java
 

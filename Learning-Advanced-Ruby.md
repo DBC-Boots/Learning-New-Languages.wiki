@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [Learning Another Language](Learning-Another-Language) ▸ **Ruby for Advanced Beginners**
+> [Wiki](Home) ▸ **Ruby for Advanced Beginners**
 
 # Ruby for Advanced Beginners
 
