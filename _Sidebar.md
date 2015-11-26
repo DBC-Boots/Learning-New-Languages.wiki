@@ -1,6 +1,6 @@
 # [[Home]]
 
-## New Languages
+## Languages
 
 * [Python](Learning-Python)
 * [Java](Learning-Java)
